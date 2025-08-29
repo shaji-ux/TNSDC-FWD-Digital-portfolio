@@ -1,0 +1,217 @@
+*{
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: 'Segoe UI', sans-serif;
+
+}
+
+body {
+
+  background: linear-gradient(135deg, black, rgba(255, 0, 191, 0.397), black);
+
+  color: white;
+
+  overflow-x: hidden;
+
+}
+
+header{
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 20px;
+
+  background-color: rgba(0,0,0,0.6);
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 1000;
+
+}
+
+.logo {
+
+  font-size: 28px;
+
+  color:bisque;
+
+  font-weight: bold;
+
+}
+
+nav ul {
+
+  list-style: none;
+
+  display: flex;
+
+  gap: 20px;
+
+}
+
+nav a {
+
+  text-decoration: none;
+
+  color: white;
+
+  transition: color 0.3s ease;
+
+}
+
+nav a:hover {
+
+  color: bisque;
+
+}
+
+section {
+
+  padding: 60px 20px;
+
+  text-align: center;
+
+}
+
+h1, h2 {
+
+  font-size: 2.5em;
+
+  background: linear-gradient(to right, white, bisque);
+
+  -webkit-background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+
+  margin-bottom: 20px;
+
+}
+
+.moving-text {
+
+  animation: moveText 5s linear infinite;
+
+}
+
+@keyframes moveText {
+
+  0% { transform: translateX(-100%); }
+
+  100% { transform: translateX(100%); }
+
+}
+
+p, li {
+
+  font-size: 1.2em;
+
+  margin-bottom: 10px;
+
+}
+
+ul {
+
+  list-style: none;
+
+  padding: 0;
+
+}
+
+form {
+
+  display: flex;
+
+  flex-direction: column;
+
+  max-width: 400px;
+
+  margin: auto;
+
+  gap: 15px;
+
+}
+
+input, textarea {
+
+  padding: 10px;
+
+  border: none;
+
+  border-radius: 5px;
+
+  font-size: 1em;
+
+}
+
+button {
+
+  padding: 10px;
+
+  background-color: #00cfff;
+
+  color: black;
+
+  font-weight: bold;
+
+  border: none;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+}
+
+button:hover {
+
+  background-color: white;
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 20px;
+
+  background-color: rgba(0,0,0,0.8);
+
+  color: #ccc;
+
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  header, nav ul {
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+  }
+
+  h1, h2 {
+
+    font-size: 2em;
+
+  }
+
+  .moving-text {
+
+    animation: none;
+
+  }
+
+}
